@@ -1,0 +1,10 @@
+id,menu,name,duration_minutes,price
+1,current_menu,Dry cut,30,28.0
+2,current_menu,Cut and finish,45,42.0
+3,current_menu,Blow dry,30,25.0
+4,current_menu,Children’s cut,30,18.0
+5,current_menu,Beard trim,20,15.0
+6,current_menu,Root colour,60,58.0
+7,current_menu,Gel manicure,60,38.0
+8,current_menu,Classic manicure,45,26.0
+9,current_menu,Eyebrow shape,20,16.0
